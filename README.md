@@ -16,7 +16,7 @@ Your theme will change between light (**Nord light**) and dark (**Nord**) based 
 
 ## Nord Light Palette (light)
 
-Light mode uses the Nord light palette (light variant of Nord).
+Light mode uses the Nord light palette — light-variant values taken from the [Foxberry palette spec](https://github.com/miskiewiczm/foxberry/blob/main/docs/PALETTE.md) (see Credits below).
 
 | Variable | Hex | Used for |
 |----------|-----|----------|
@@ -47,7 +47,7 @@ Light mode uses the Nord light palette (light variant of Nord).
 
 ## Nord Palette (dark)
 
-Dark mode uses the official [Nord palette](https://www.nordtheme.com/docs/colors-and-palettes).
+Dark mode uses the official [Nord palette](https://www.nordtheme.com/docs/colors-and-palettes) (see Credits below).
 
 ### Polar Night
 | Color | Hex | Used for |
@@ -119,3 +119,9 @@ So it would look like this:
   border-bottom: none;
 } */
 ```
+
+# Credits
+
+- Based on the original custom Kagi theme by [jcrabapple](https://github.com/jcrabapple) — see the upstream repo [`jcrabapple/kagi_nord_light-dark`](https://github.com/jcrabapple/kagi_nord_light-dark). If you enjoy this theme, consider supporting the original author via their [Kofi page](https://ko-fi.com/jcrabapple).
+- Dark palette: [Nord](https://www.nordtheme.com/docs/colors-and-palettes) (nordtheme.com).
+- Light palette ("Nord light"): light-variant values from [Foxberry](https://github.com/miskiewiczm/foxberry) by [miskiewiczm](https://github.com/miskiewiczm), per its [palette specification](https://github.com/miskiewiczm/foxberry/blob/main/docs/PALETTE.md).
