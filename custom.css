@@ -29,7 +29,7 @@
   --color-scheme: light;
   --app-bg: var(--base);
   --app-text: var(--text);
-  --header-bg: var(--crust);
+  --header-bg: var(--app-bg);
   --app-frame-bg: var(--app-bg);
   --landing-bg: var(--app-bg);
   --app-bg-opac: rgba(30, 30, 46, 0);
