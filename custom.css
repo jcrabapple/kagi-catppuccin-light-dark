@@ -98,10 +98,10 @@
   --danger: var(--red);
   --success: var(--green);
   --calm: var(--surface0);
-  --link: var(--blue);
-  --primary-hover: var(--blue);
-  --primary-hover-hover: var(--sapphire);
-  --primary-visited: var(--sapphire);
+  --link: var(--purple-600);
+  --primary-hover: var(--purple-600);
+  --primary-hover-hover: var(--purple-500);
+  --primary-visited: var(--teal);
   --kagi-highlight: var(--yellow);
   --beta-tag-bg: var(--yellow);
   --beta-tag-text: var(--base);
@@ -125,7 +125,7 @@
   --box-shadow-15: rgba(0, 0, 0, .15);
   --ranked-box-shadow: rgba(0, 0, 0, .25);
   --color-search-input-border: var(--mauve);
-  --color-search-input: var(--app-bg);
+  --color-search-input: var(--base);
   --color-search-input-opac: var(--app-bg-opac);
   --color-danger: var(--red);
   --input-bg: var(--app-bg);
@@ -149,7 +149,7 @@
   --result-rank-icon-stroke_promoted: var(--text);
   --result-item-highlight: var(--sky);
   --search-result-content-text: var(--text);
-  --search-result-url-link: var(--sapphire);
+  --search-result-url-link: var(--green);
   --search-result-title: var(--text);
   --search-result-title-hover: var(--primary-hover);
   --search-result-date-bg: var(--surface0);
@@ -722,14 +722,6 @@ input[type=date] {
 /* Privacy Popover */
 #popover-privacy > p:nth-child(3) > span > i {
   color: var(--crust) !important;
-}
-
-/* Search Box */
-form#form,
-.search-form,
-.search-form .search-bar,
-#promptBox {
-  background-color: var(--app-bg) !important;
 }
 
 /* Search Results */
