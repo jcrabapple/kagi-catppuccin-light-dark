@@ -1,4 +1,4 @@
-# Kagi Catppuccin Light/Dark Theme
+# Kagi Light/Dark Theme (Catppuccin Latte / Nord)
 
 ![Screenshot](Screenshot%202024-12-24%20at%2010-38-52%20Kagi%20Search.png)
 
@@ -6,13 +6,13 @@ Copy and paste the contents of custom.css into the Custom CSS box in your Kagi a
 
 Set your theme colors in Kagi appearance settings to:
 - Light: #eff1f5
-- Dark: #1e1e2e
+- Dark: #2E3440
 
 If you enjoy this theme and would like to buy me a coffee, you can do so via my [Kofi page](https://ko-fi.com/jcrabapple).
 
 # Color Palettes
 
-Your theme will change between light (**Catppuccin Latte**) and dark (**Catpuccin Mocha**) based on your browser/system settings, and via the toggle in the Kagi sidebar. Dark (Mocha) is the default.
+Your theme will change between light (**Catppuccin Latte**) and dark (**Nord**) based on your browser/system settings, and via the toggle in the Kagi sidebar. Dark (Nord) is the default.
 
 ## Catppuccin Latte Palette
 
@@ -45,36 +45,41 @@ Your theme will change between light (**Catppuccin Latte**) and dark (**Catpucci
 | Mantle     | #e6e9ef  | Slightly darker background |
 | Crust      | #dce0e8  | Darkest background |
 
-## Catppuccin Mocha Palette
+## Nord Palette (dark)
 
-| Color Name | Hex Code | Description |
-|------------|----------|-------------|
-| Rosewater  | #f5e0dc  | Light pink-orange accent |
-| Flamingo   | #f2cdcd  | Light pink accent |
-| Pink       | #f5c2e7  | Vibrant pink accent |
-| Mauve      | #cba6f7  | Purple accent |
-| Red        | #f38ba8  | Primary red |
-| Maroon     | #eba0ac  | Dark red accent |
-| Peach      | #fab387  | Orange accent |
-| Yellow     | #f9e2af  | Primary yellow |
-| Green      | #a6e3a1  | Primary green |
-| Teal       | #94e2d5  | Blue-green accent |
-| Sky        | #89dceb  | Light blue accent |
-| Sapphire   | #74c7ec  | Blue accent |
-| Blue       | #89b4fa  | Primary blue |
-| Lavender   | #b4befe  | Light purple accent |
-| Text       | #cdd6f4  | Main text color |
-| Subtext1   | #bac2de  | Dimmed text/comments |
-| Subtext0   | #a6adc8  | Dimmer text/comments |
-| Overlay2   | #9399b2  | Overlay highlights |
-| Overlay1   | #7f849c  | Overlay and inactive elements |
-| Overlay0   | #6c7086  | Faded overlay elements |
-| Surface2   | #585b70  | Surface highlights |
-| Surface1   | #45475a  | Light surface highlights |
-| Surface0   | #313244  | Surface colors |
-| Base       | #1e1e2e  | Base background |
-| Mantle     | #181825  | Slightly darker background |
-| Crust      | #11111b  | Darkest background |
+Dark mode uses the official [Nord palette](https://www.nordtheme.com/docs/colors-and-palettes).
+
+### Polar Night
+| Color | Hex | Used for |
+|-------|-----|----------|
+| nord0 | #2E3440 | Base background |
+| nord1 | #3B4252 | Mantle / surface0 / overlay0 |
+| nord2 | #434C5E | Crust / surface1 / overlay1 |
+| nord3 | #4C566A | Surface2 / overlay2 |
+
+### Snow Storm
+| Color | Hex | Used for |
+|-------|-----|----------|
+| nord4 | #D8DEE9 | Subtext0 |
+| nord5 | #E5E9F0 | Subtext1 |
+| nord6 | #ECEFF4 | Text |
+
+### Frost
+| Color | Hex | Used for |
+|-------|-----|----------|
+| nord7 | #8FBCBB | Teal |
+| nord8 | #88C0D0 | Sky |
+| nord9 | #81A1C1 | Blue (links / primary accent) |
+| nord10 | #5E81AC | Sapphire |
+
+### Aurora
+| Color | Hex | Used for |
+|-------|-----|----------|
+| nord11 | #BF616A | Red / maroon / flamingo |
+| nord12 | #D08770 | Peach (orange) |
+| nord13 | #EBCB8B | Yellow |
+| nord14 | #A3BE8C | Green |
+| nord15 | #B48EAD | Pink / mauve / lavender / rosewater |
 
 # Fonts
 
