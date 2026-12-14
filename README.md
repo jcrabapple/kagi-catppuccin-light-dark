@@ -5,7 +5,7 @@
 Copy and paste the contents of custom.css into the Custom CSS box in your Kagi appearance settings.
 
 Set your theme colors in Kagi appearance settings to:
-- Light: #E5E9F0
+- Light: #ECEFF4
 - Dark: #2E3440
 
 If you enjoy this theme and would like to buy me a coffee, you can do so via my [Kofi page](https://ko-fi.com/jcrabapple).
@@ -16,34 +16,31 @@ Your theme will change between light (**Nord light**) and dark (**Nord**) based 
 
 ## Nord Light Palette (light)
 
-Light mode uses the Nord light palette — light-variant values taken from the [Foxberry palette spec](https://github.com/miskiewiczm/foxberry/blob/main/docs/PALETTE.md) (see Credits below).
+Light mode is a light variant built only from the official [Nord palette](https://www.nordtheme.com/docs/colors-and-palettes): Snow Storm for backgrounds, Polar Night for text, Frost/Aurora for accents (see Credits below).
 
-| Variable | Hex | Used for |
-|----------|-----|----------|
-| base | #E5E9F0 | Page background |
-| mantle | #EFF2F6 | Raised background |
-| crust | #D1D6E0 | Header / title bar |
-| surface0 | #DFE3EA | Surfaces |
-| surface1 | #D8DEE9 | Panels, selection |
-| surface2 | #C9D0DC | Lines, separators |
-| overlay0 | #D1D6E0 | Overlay |
-| overlay1 | #C9D0DC | Overlay, inactive elements |
-| overlay2 | #8E97A8 | Dimmed overlay |
-| text | #3B4252 | Base text |
-| subtext1 | #4C566A | Dimmed text |
-| subtext0 | #6A7488 | Comments |
-| teal | #36816F | Accent (nord7) |
-| sky | #287F92 | Accent (nord8) |
-| blue | #5374B3 | Links / primary accent (nord9) |
-| sapphire | #3F79A8 | Deep accent (nord10) |
-| red / maroon | #BE525A | Errors (nord11) |
-| flamingo | #DA656D | Bright red (nord11) |
-| peach | #B15E37 | Orange (nord12) |
-| yellow | #967044 | Bronze (nord13) |
-| green | #4E8044 | Success (nord14) |
-| mauve | #986393 | Purple (nord15) |
-| pink | #B077AB | Bright purple (nord15) |
-| lavender / rosewater | #CAB0C6 | Pale purple (nord15) |
+| Variable | Hex | Nord | Used for |
+|----------|-----|------|----------|
+| base | #ECEFF4 | nord6 | Page background |
+| mantle | #E5E9F0 | nord5 | Raised background |
+| crust | #D8DEE9 | nord4 | Header / title bar |
+| surface0 | #E5E9F0 | nord5 | Surfaces |
+| surface1 | #D8DEE9 | nord4 | Panels, selection |
+| surface2 | #D8DEE9 | nord4 | Lines, separators |
+| overlay0 | #D8DEE9 | nord4 | Subtle overlay |
+| overlay1 | #4C566A | nord3 | Overlay |
+| overlay2 | #434C5E | nord2 | Dimmed overlay |
+| text | #2E3440 | nord0 | Base text |
+| subtext1 | #3B4252 | nord1 | Dimmed text |
+| subtext0 | #4C566A | nord3 | Comments |
+| teal | #8FBCBB | nord7 | Accent |
+| sky | #88C0D0 | nord8 | Accent |
+| sapphire | #81A1C1 | nord9 | Accent |
+| blue | #5E81AC | nord10 | Links / primary accent |
+| red / maroon / flamingo | #BF616A | nord11 | Errors |
+| peach | #D08770 | nord12 | Orange accent |
+| yellow | #EBCB8B | nord13 | Yellow accent |
+| green | #A3BE8C | nord14 | Success accent |
+| pink / mauve / lavender / rosewater | #B48EAD | nord15 | Purple accents |
 
 ## Nord Palette (dark)
 
@@ -123,5 +120,4 @@ So it would look like this:
 # Credits
 
 - Based on the original custom Kagi theme by [jcrabapple](https://github.com/jcrabapple) — see the upstream repo [`jcrabapple/kagi_nord_light-dark`](https://github.com/jcrabapple/kagi_nord_light-dark). If you enjoy this theme, consider supporting the original author via their [Kofi page](https://ko-fi.com/jcrabapple).
-- Dark palette: [Nord](https://www.nordtheme.com/docs/colors-and-palettes) (nordtheme.com).
-- Light palette ("Nord light"): light-variant values from [Foxberry](https://github.com/miskiewiczm/foxberry) by [miskiewiczm](https://github.com/miskiewiczm), per its [palette specification](https://github.com/miskiewiczm/foxberry/blob/main/docs/PALETTE.md).
+- Both palettes use the official [Nord palette](https://www.nordtheme.com/docs/colors-and-palettes) (nordtheme.com): dark mode maps Kagi's variables directly onto Polar Night / Snow Storm / Frost / Aurora, and light mode ("Nord light") is a light variant built from the same Snow Storm / Polar Night / Frost / Aurora colors.
