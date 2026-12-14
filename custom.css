@@ -1,30 +1,31 @@
 :root {
-  --rosewater: #dc8a78;
-  --flamingo: #dd7878;
-  --pink: #ea76cb;
-  --mauve: #8839ef;
-  --red: #d20f39;
-  --maroon: #e64553;
-  --peach: #fe640b;
-  --yellow: #df8e1d;
-  --green: #40a02b;
-  --teal: #179299;
-  --sky: #04a5e5;
-  --sapphire: #209fb5;
-  --blue: #1e66f5;
-  --lavender: #7287fd;
-  --text: #4c4f69;
-  --subtext1: #5c5f77;
-  --subtext0: #6c6f85;
-  --overlay2: #7c7f93;
-  --overlay1: #8c8fa1;
-  --overlay0: #9ca0b0;
-  --surface2: #acb0be;
-  --surface1: #bcc0cc;
-  --surface0: #ccd0da;
-  --base: #eff1f5;
-  --mantle: #e6e9ef;
-  --crust: #dce0e8;
+  /* Light palette: Nord light */
+  --rosewater: #CAB0C6;
+  --flamingo: #DA656D;
+  --pink: #B077AB;
+  --mauve: #986393;
+  --red: #BE525A;
+  --maroon: #BE525A;
+  --peach: #B15E37;
+  --yellow: #967044;
+  --green: #4E8044;
+  --teal: #36816F;
+  --sky: #287F92;
+  --sapphire: #3F79A8;
+  --blue: #5374B3;
+  --lavender: #CAB0C6;
+  --text: #3B4252;
+  --subtext1: #4C566A;
+  --subtext0: #6A7488;
+  --overlay2: #8E97A8;
+  --overlay1: #C9D0DC;
+  --overlay0: #D1D6E0;
+  --surface2: #C9D0DC;
+  --surface1: #D8DEE9;
+  --surface0: #DFE3EA;
+  --base: #E5E9F0;
+  --mantle: #EFF2F6;
+  --crust: #D1D6E0;
   --color-scheme: light;
   --app-bg: var(--base);
   --app-text: var(--text);
@@ -281,6 +282,7 @@
 
 @media (prefers-color-scheme: dark) {
   .theme_moon_dark_conditional {
+    /* Dark palette: Nord (https://www.nordtheme.com/docs/colors-and-palettes) */
     --rosewater: #B48EAD;
     --flamingo: #BF616A;
     --pink: #B48EAD;

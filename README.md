@@ -1,49 +1,49 @@
-# Kagi Light/Dark Theme (Catppuccin Latte / Nord)
+# Kagi Nord Light/Dark Theme
 
 ![Screenshot](Screenshot%202024-12-24%20at%2010-38-52%20Kagi%20Search.png)
 
 Copy and paste the contents of custom.css into the Custom CSS box in your Kagi appearance settings.
 
 Set your theme colors in Kagi appearance settings to:
-- Light: #eff1f5
+- Light: #E5E9F0
 - Dark: #2E3440
 
 If you enjoy this theme and would like to buy me a coffee, you can do so via my [Kofi page](https://ko-fi.com/jcrabapple).
 
 # Color Palettes
 
-Your theme will change between light (**Catppuccin Latte**) and dark (**Nord**) based on your browser/system settings, and via the toggle in the Kagi sidebar. Dark (Nord) is the default.
+Your theme will change between light (**Nord light**) and dark (**Nord**) based on your browser/system settings, and via the toggle in the Kagi sidebar. Dark (Nord) is the default.
 
-## Catppuccin Latte Palette
+## Nord Light Palette (light)
 
-| Color Name | Hex Code | Description |
-|------------|----------|-------------|
-| Rosewater  | #dc8a78  | Light pink-orange accent |
-| Flamingo   | #dd7878  | Light pink accent |
-| Pink       | #ea76cb  | Vibrant pink accent |
-| Mauve      | #8839ef  | Purple accent |
-| Red        | #d20f39  | Primary red |
-| Maroon     | #e64553  | Dark red accent |
-| Peach      | #fe640b  | Orange accent |
-| Yellow     | #df8e1d  | Primary yellow |
-| Green      | #40a02b  | Primary green |
-| Teal       | #179299  | Blue-green accent |
-| Sky        | #04a5e5  | Light blue accent |
-| Sapphire   | #209fb5  | Blue accent |
-| Blue       | #1e66f5  | Primary blue |
-| Lavender   | #7287fd  | Light purple accent |
-| Text       | #4c4f69  | Main text color |
-| Subtext1   | #5c5f77  | Dimmed text/comments |
-| Subtext0   | #6c6f85  | Dimmer text/comments |
-| Overlay2   | #7c7f93  | Overlay highlights |
-| Overlay1   | #8c8fa1  | Overlay and inactive elements |
-| Overlay0   | #9ca0b0  | Faded overlay elements |
-| Surface2   | #acb0be  | Surface highlights |
-| Surface1   | #bcc0cc  | Light surface highlights |
-| Surface0   | #ccd0da  | Surface colors |
-| Base       | #eff1f5  | Base background |
-| Mantle     | #e6e9ef  | Slightly darker background |
-| Crust      | #dce0e8  | Darkest background |
+Light mode uses the Nord light palette (light variant of Nord).
+
+| Variable | Hex | Used for |
+|----------|-----|----------|
+| base | #E5E9F0 | Page background |
+| mantle | #EFF2F6 | Raised background |
+| crust | #D1D6E0 | Header / title bar |
+| surface0 | #DFE3EA | Surfaces |
+| surface1 | #D8DEE9 | Panels, selection |
+| surface2 | #C9D0DC | Lines, separators |
+| overlay0 | #D1D6E0 | Overlay |
+| overlay1 | #C9D0DC | Overlay, inactive elements |
+| overlay2 | #8E97A8 | Dimmed overlay |
+| text | #3B4252 | Base text |
+| subtext1 | #4C566A | Dimmed text |
+| subtext0 | #6A7488 | Comments |
+| teal | #36816F | Accent (nord7) |
+| sky | #287F92 | Accent (nord8) |
+| blue | #5374B3 | Links / primary accent (nord9) |
+| sapphire | #3F79A8 | Deep accent (nord10) |
+| red / maroon | #BE525A | Errors (nord11) |
+| flamingo | #DA656D | Bright red (nord11) |
+| peach | #B15E37 | Orange (nord12) |
+| yellow | #967044 | Bronze (nord13) |
+| green | #4E8044 | Success (nord14) |
+| mauve | #986393 | Purple (nord15) |
+| pink | #B077AB | Bright purple (nord15) |
+| lavender / rosewater | #CAB0C6 | Pale purple (nord15) |
 
 ## Nord Palette (dark)
 
